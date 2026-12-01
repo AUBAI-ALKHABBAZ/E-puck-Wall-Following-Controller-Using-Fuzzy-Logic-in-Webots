@@ -1,0 +1,89 @@
+#VRML_SIM R2023b utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.4307730055176597 -0.512200286681863 0.743024551438443 4.588819533092579
+  position -0.2172659400483654 1.2298116923935887 2.2609913743295507
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 3 3
+}
+E-puck {
+  translation -1.20917 -0.860561 -0.000106091
+  rotation 0.0008569885969874447 0.00026165032183358196 0.9999995985547463 0.13100815696908064
+  controller "E-puck-Fuzzy-Logic"
+  controllerArgs [
+    ""
+  ]
+  groundSensorsSlot [
+    Display {
+      width 400
+      height 400
+    }
+    Display {
+      name "display2"
+      width 400
+      height 400
+    }
+  ]
+}
+DEF W1 Solid {
+  translation -0.661235 -0.842163 0.05
+  rotation 0 0 1 -2.8797953071795863
+  children [
+    DEF W1 Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 1.4 0.05 0.2
+      }
+    }
+  ]
+  boundingObject USE W1
+  physics Physics {
+  }
+}
+DEF W1 Solid {
+  translation 0.129116 -0.525589 0.05
+  rotation 0 0 -1 2.3562
+  children [
+    DEF W1 Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.5 0.05 0.2
+      }
+    }
+  ]
+  name "solid(1)"
+  boundingObject USE W1
+  physics Physics {
+  }
+}
+DEF W1 Solid {
+  translation 0.353493 -0.132524 0.05
+  rotation 0 0 -1 1.8326
+  children [
+    DEF W1 Shape {
+      appearance PBRAppearance {
+      }
+      geometry Box {
+        size 0.5 0.05 0.2
+      }
+    }
+  ]
+  name "solid(2)"
+  boundingObject USE W1
+  physics Physics {
+  }
+}
