@@ -91,8 +91,8 @@ To monitor controller behavior live during simulation:
 ### Installation
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone [https://github.com/AUBAI-ALKHABBAZ/E-puck-Wall-Following-Controller-Using-Fuzzy-Logic-in-Webots.git]  (https://github.com/AUBAI-ALKHABBAZ/E-puck-Wall-Following-Controller-Using-Fuzzy-Logic-in-Webots.git)
+    cd E-puck-Wall-Following-Controller-Using-Fuzzy-Logic-in-Webots
    ```
 2. Install the required Python libraries:
    ```bash
