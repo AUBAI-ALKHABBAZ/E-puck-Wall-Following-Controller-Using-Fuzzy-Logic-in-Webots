@@ -69,3 +69,41 @@ The crisp `Speed_Correction` output (`fuzzy_out`) is applied differentially to t
 ```python
 left_speed_percentage  = normal_speed_percentage + fuzzy_out
 right_speed_percentage = normal_speed_percentage - fuzzy_out
+```
+
+---
+
+## 📊 Real-Time Webots Displays
+
+To monitor controller behavior live during simulation:
+* **Display 1 (`Distance Error`):** Plots the 5 triangular input membership functions (`NB`, `NS`, `ZE`, `PS`, `PB`) and tracks the live sensor error with a vertical cursor (`V`).
+* **Display 2 (`Speed Correction`):** Plots the 5 trapezoidal output membership functions (`RL`, `RS`, `ZE`, `LS`, `LL`) and displays the resulting crisp `Fuzzy Out` value.
+
+---
+
+## 🛠️ Prerequisites & Setup
+
+### Requirements
+* **Webots** (R2023b or newer recommended)
+* **Python 3.8+**
+* **NumPy** & **SciKit-Fuzzy**
+
+### Installation
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/<your-username>/<your-repo-name>.git
+   cd <your-repo-name>
+   ```
+2. Install the required Python libraries:
+   ```bash
+   pip install numpy scikit-fuzzy
+   ```
+3. Open the world file (`.wbt`) inside **Webots**.
+4. Ensure the `e-puck` robot node has two `Display` devices configured in its `extensionSlot` and its controller is set to `E-puck-Fuzzy-Logic`.
+5. Run the simulation!
+
+---
+
+## 🎓 Academic Context
+* **Institution:** Syrian Virtual University (SVU)
+* **Course:** `BDM501` — Discrete Mathematics / Fuzzy Logic (Term `F25`)
